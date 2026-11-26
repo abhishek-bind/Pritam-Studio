@@ -2,7 +2,7 @@
 
 A luxury, responsive business website built for **Pritam Studio (Varanasi, Since 2004)** — showcasing 20+ years of wedding photography, pre-wedding shoots, cinematic films, drone coverage, and professional video editing services across Eastern Uttar Pradesh.
 
-🔗 **[Live Website Preview](https://abhishek-bind.github.io/Pritam-Studio/)** *(अगर आपने GitHub Pages चालू किया है तो यह लिंक काम करेगा)*
+🔗 **[Live Website Preview](https://abhishek-bind.github.io/Pritam-Studio/)** 
 
 ---
 
